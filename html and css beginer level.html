@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  
+  
+  <!--CSS starts-->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    
+    header {
+      background: linear-gradient(135deg, #222, #444);
+      color: white;
+      padding: 20px;
+    }
+
+  
+    .header-top {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+   
+    .profile-pic {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid white;
+      object-fit: cover;
+      background: #ddd;
+    }
+
+
+    .header-text h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    .header-text p {
+      margin: 5px 0 0;
+    }
+
+    
+    nav {
+      margin-top: 15px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00aced;
+    }
+
+    
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #222;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    
+    .skills, .projects {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      flex: 1 1 220px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 8px 15px rgba(0,0,0,0.2);
+    }
+
+  
+    #contact a {
+      color: #007acc;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    #contact a:hover {
+      color: #005999;
+      text-decoration: underline;
+    }
+
+    
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 40px;
+    }
+
+
+    @media (max-width: 600px) {
+      .header-top {
+        flex-direction: column;
+        text-align: center;
+      }
+      nav {
+        margin-top: 10px;
+      }
+    }
+  </style>
+  
+</head>
+
+<body>
+
+
+<!--Now, from here the html starts-->
+  <header>
+    
+    <div class="header-top">
+    <img src="https://b.fssta.com/uploads/application/soccer/headshots/885.vresize.140.170.medium.1.png" 
+     alt="Profile" class="profile-pic">
+
+
+      <div class="header-text">
+        <h1>My Info</h1>
+        <p>Just a website with HTML & CSS</p>
+      </div>
+    </div>
+
+  
+    <nav>
+   
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+         <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!--Skills attributers-->
+
+  <section id="skills">
+    <h2>Skills:</h2>
+    <div class="skills">
+      <div class="card">C++</div>
+      <div class="card">Java</div>
+      <div class="card">Javascript</div>
+            <div class="card">Node.js</div>
+    </div>
+  </section>
+
+  <!--Project list-->
+  <section id="projects">
+    <h2>Projects:</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>  <a href="https://lnkd.in/eWQP65-B">Expense Tracker</a></h3>
+        <p>A page created as a beginner-level, which tracks the daily expense </p>
+      </div>
+   
+  </section>
+  <!--about section-->
+<section id="about">
+    <h2>About Me:</h2>
+    <p>Hello...! I’m <b> <a href="https://lnkd.in/eWQP65-B">Shahin</a></b>, a beginner in web development. </p>
+<p>    This is my first portfolio page made with <small><b>HTML</b></small> & <small><b>CSS</b></small>.</p>
+  <p> <u>NOTE:</u> This is <b>not</b>-undergone from chatGPT or other AI tools. It is pure basic learn'd web languages(GPT is only used for colors foundation's). </p>
+  </section>
+  
+    <!--contact section-->
+  <section id="contact">
+    <h2>Contact:</h2>
+  <div class="card">
+    <a href="mailto:mohammedshahin6610@gmail.com"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" 
+       alt="Email" width="20" height="20"></a></div>
+       <br>
+    <div class="card">   
+<a href="https://github.com/shahin-glitch"target="_blank">
+  <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" 
+       alt="GitHub" width="20" height="20"></a></div>
+       <br>
+   <div class="card">
+    <a href="https://www.linkedin.com/in/mohammed-shahin6610/" target="_blank">
+  <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" 
+       alt="LinkedIn" width="20" height="20"></a> </div>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 My Info | Built with ❤️</p>
+  </footer>
+
+</body>
+</html>
